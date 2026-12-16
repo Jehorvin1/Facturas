@@ -1,0 +1,30 @@
+{
+  "name": "Facturas El Novillo",
+  "short_name": "Facturas",
+  "description": "Facturas y proformas de Agroveterinaria El Novillo, con la lista de precios de Eleventa.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d5c3e",
+  "theme_color": "#1d5c3e",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "recibir",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "titulo",
+      "text": "texto",
+      "url": "enlace",
+      "files": [
+        { "name": "archivos", "accept": ["image/*", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", ".xlsx", "application/vnd.ms-excel", ".xls", "text/csv", "text/comma-separated-values", ".csv", "text/plain", ".txt"] }
+      ]
+    }
+  }
+}
